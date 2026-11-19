@@ -1,0 +1,35 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "modules": [
+    "title",
+    "separator",
+    "os",
+    "host",
+    "uptime",
+    "packages",
+    "shell",
+    "de",
+    {
+      "type":"memory",
+      "key":"Memory",
+      "percent":{
+        "type":3,
+        "green":30,
+        "yellow":70
+      }
+    },
+    "swap",
+    "disk",
+    "battery",
+    "poweradapter",
+    "localip",
+    "locale",
+    "cpu",
+    "gpu",
+    "break"
+  ],
+  "logo": {
+    "type": "file",
+    "source": "C:/Users/mateus.silva_princip/AppData/Local/pipx/pipx/venvs/terminal-flow/Lib/site-packages/terminal_flow/text/pusheen.txt"
+  }
+}

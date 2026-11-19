@@ -1,0 +1,6 @@
+# Segredos: ficam só na máquina (modelo em .env.example)
+.env
+
+# Backups locais dos programas e do sync
+*.bak*
+*.pre-dotfiles*

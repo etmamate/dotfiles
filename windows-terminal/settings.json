@@ -1,0 +1,122 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+    "actions": [],
+    "copyFormatting": "none",
+    "copyOnSelect": false,
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "keybindings": 
+    [
+        {
+            "id": "Terminal.CopyToClipboard",
+            "keys": "ctrl+c"
+        },
+        {
+            "id": "Terminal.PasteFromClipboard",
+            "keys": "ctrl+v"
+        },
+        {
+            "id": "Terminal.DuplicatePaneAuto",
+            "keys": "alt+shift+d"
+        }
+    ],
+    "newTabMenu": 
+    [
+        {
+            "type": "remainingProfiles"
+        }
+    ],
+    "profiles": 
+    {
+        "defaults": 
+        {
+            "colorScheme": "One Half Dark",
+            "font": 
+            {
+                "face": "AdwaitaMono Nerd Font",
+                "size": 11
+            }
+        },
+        "list": 
+        [
+            {
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "hidden": false,
+                "name": "Windows PowerShell"
+            },
+            {
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "hidden": false,
+                "name": "Prompt de comando"
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "hidden": false,
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure"
+            },
+            {
+                "guid": "{62199f2d-e9a5-50b7-9afb-9e54525a2d47}",
+                "hidden": false,
+                "name": "Developer Command Prompt for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{70205319-ba4b-5866-85ba-9be5ccbcdb73}",
+                "hidden": false,
+                "name": "Developer PowerShell for VS 18",
+                "source": "Windows.Terminal.VisualStudio"
+            },
+            {
+                "guid": "{16208362-94fc-5b1f-a491-5b2624d5ab56}",
+                "hidden": true,
+                "name": "Visual Studio Debug Console",
+                "source": "VSDebugConsole"
+            },
+            {
+                "antialiasingMode": "grayscale",
+                "colorScheme": "EVA-01",
+                "font": 
+                {
+                    "size": 10,
+                    "weight": "normal"
+                },
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "hidden": false,
+                "name": "PowerShell",
+                "opacity": 95,
+                "source": "Windows.Terminal.PowershellCore",
+                "useAcrylic": false
+            }
+        ]
+    },
+    "schemes": 
+    [
+        {
+            "background": "#140B1F",
+            "black": "#1E1430",
+            "blue": "#7B4FC9",
+            "brightBlack": "#4A3A63",
+            "brightBlue": "#9F7BE8",
+            "brightCyan": "#7FF0E0",
+            "brightGreen": "#90FF59",
+            "brightPurple": "#D57BF0",
+            "brightRed": "#FF5A3C",
+            "brightWhite": "#F2EDF8",
+            "brightYellow": "#FFC14D",
+            "cursorColor": "#9EFF3D",
+            "cyan": "#4FD1C5",
+            "foreground": "#7BEF7D",
+            "green": "#64D93A",
+            "name": "EVA-01",
+            "purple": "#B04BD6",
+            "red": "#E8321F",
+            "selectionBackground": "#5B2F8C",
+            "white": "#C9BFD8",
+            "yellow": "#FF9A1F"
+        }
+    ],
+    "themes": []
+}

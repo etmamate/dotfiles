@@ -1,0 +1,22 @@
+C:\Users\mateus.silva_princip\.cargo\bin
+C:\Users\mateus.silva_princip\AppData\Local\agy\bin
+C:\Users\mateus.silva_princip\AppData\Local\Programs\Python\Python314\Scripts\
+C:\Users\mateus.silva_princip\AppData\Local\Programs\Python\Python314\
+C:\Users\mateus.silva_princip\AppData\Local\Programs\Python\Launcher\
+C:\Users\mateus.silva_princip\.local\bin
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WindowsApps
+C:\Users\mateus.silva_princip\AppData\Local\Programs\Microsoft VS Code\bin
+C:\Users\mateus.silva_princip\AppData\Local\GitHubDesktop\bin
+C:\Users\mateus.silva_princip\AppData\Local\Kingsoft\WPS Office\12.1.0.27458\clitool
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\OpenJS.NodeJS.22_Microsoft.Winget.Source_8wekyb3d8bbwe\node-v22.23.1-win-x64
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\rtk-ai.rtk_Microsoft.Winget.Source_8wekyb3d8bbwe
+C:\Program Files\MySQL\MySQL Server 8.0\bin
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\marlocarlo.pstop_Microsoft.Winget.Source_8wekyb3d8bbwe
+c:\users\mateus.silva_princip\appdata\roaming\python\python314\scripts
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\zig.zig_Microsoft.Winget.Source_8wekyb3d8bbwe\zig-x86_64-windows-0.16.0
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\Fastfetch-cli.Fastfetch_Microsoft.Winget.Source_8wekyb3d8bbwe
+C:\Users\mateus.silva_princip\AppData\Local\cava\
+C:\Users\mateus.silva_princip\AppData\Local\Microsoft\WinGet\Packages\junegunn.fzf_Microsoft.Winget.Source_8wekyb3d8bbwe
+C:\Users\mateus.silva_princip\.dotnet\tools
+C:\Users\mateus.silva_princip\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim
+C:\Mateus-Workspace\cs-cli

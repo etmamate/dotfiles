@@ -1,0 +1,16 @@
+#!/bin/sh
+# Bloqueia o commit quando algum valor do .env aparece nas mudanças staged.
+[ -f .env ] || exit 0
+
+status=0
+staged=$(git diff --cached -U0 --no-color)
+while IFS='=' read -r nome valor || [ -n "$nome" ]; do
+    case "$nome" in ''|\#*) continue ;; esac
+    valor=$(printf '%s' "$valor" | tr -d '\r')
+    [ ${#valor} -ge 8 ] || continue
+    if printf '%s' "$staged" | grep -F -q -- "$valor"; then
+        echo "pre-commit: o valor de $nome aparece nas mudanças staged. Commit bloqueado." >&2
+        status=1
+    fi
+done < .env
+exit $status

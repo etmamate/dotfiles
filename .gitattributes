@@ -1,0 +1,2 @@
+# Grava os bytes como estão: os arquivos são lidos pelos programas e sem conversão de fim de linha.
+* -text
