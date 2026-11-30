@@ -20,7 +20,15 @@
     },
     "swap",
     "disk",
-    "battery",
+    {
+      "type":"battery",
+      "key":"Battery",
+      "percent":{
+        "type":3,
+        "green":30,
+        "yellow":70
+      }
+    },
     "poweradapter",
     "localip",
     "locale",
